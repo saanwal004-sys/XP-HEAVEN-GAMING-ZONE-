@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XP Heaven - THE ULTIMATE GAMING EXPERIENCE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        body {
+            background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #ff416c;
+        }
+        .games-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .game-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid #ff416c;
+            border-radius: 15px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .game-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px #ff416c;
+        }
+        .game-card h3 {
+            margin-bottom: 10px;
+            color: #ffcc00;
+        }
+        .game-card p {
+            margin-bottom: 5px;
+        }
+        .challenge-section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid #ff4b2b;
+            border-radius: 15px;
+            padding: 20px;
+            max-width: 600px;
+            margin: 40px auto 0 auto;
+            text-align: center;
+        }
+        .challenge-section h3 {
+            color: #00ffcc;
+            margin-bottom: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #111;
+            border-top: 2px solid #ff416c;
+        }
+        @media (max-width: 768px) {
+            .games-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>XP Heaven</h1>
+        <p>THE ULTIMATE GAMING EXPERIENCE</p>
+    </header>
+
+    <!-- PC Games Section -->
+    <section id="pc-games">
+        <h2>PC GAMES</h2>
+        <div class="games-container">
+            <div class="game-card">
+                <h3>Valorant</h3>
+                <p>10 minutes: Rs. 250</p>
+                <p>Target Kills Challenge Available</p>
+            </div>
+            <div class="game-card">
+                <h3>CS:GO Legacy</h3>
+                <p>10 minutes: Rs. 250</p>
+                <p>Target Kills Challenge Available</p>
+            </div>
+            <div class="game-card">
+                <h3>Minecraft</h3>
+                <p>10 minutes: Rs. 250</p>
+            </div>
+            <div class="game-card">
+                <h3>KOF 97</h3>
+                <p>10 minutes: Rs. 250</p>
+                <p>Challenge Available</p>
+            </div>
+            <div class="game-card">
+                <h3>Asphalt Legends</h3>
+                <p>10 minutes: Rs. 250</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PS4 Games Section -->
+    <section id="ps4-games">
+        <h2>PS4 GAMES</h2>
+        <div class="games-container">
+            <div class="game-card">
+                <h3>FIFA</h3>
+                <p>10 minutes: Rs. 270</p>
+                <p>Challenge Available</p>
+            </div>
+            <div class="game-card">
+                <h3>Uncharted</h3>
+                <p>10 minutes: Rs. 270</p>
+            </div>
+            <div class="game-card">
+                <h3>GTA 5</h3>
+                <p>10 minutes: Rs. 270</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section -->
+    <section id="challenges">
+        <h2>CHALLENGES</h2>
+        <div class="challenge-section">
+            <h3>KOF 97 & FIFA</h3>
+            <p>Entry Fee: Rs. 250</p>
+            <p>Winning Prize: Rs. 500</p>
+        </div>
+        <div class="challenge-section">
+            <h3>CS:GO & Valorant Target Kills</h3>
+            <p>Entry Fee: Rs. 250</p>
+            <p>Winning Prize: Rs. 500</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 XP Heaven. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
